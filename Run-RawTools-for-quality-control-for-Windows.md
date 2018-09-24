@@ -29,13 +29,13 @@ Within the `qc_output` folder, a `QC.xml` tracking folder and a `QcDataTable.csv
 
 ### Quality control analysis with a database search
 
-To perform a QC analysis with a database search, we will need to use a few more parameters. You will also need a fasta sequence database. We will be using a human database from [UniProt](https://www.uniprot.org/). Input the command below:
+To perform a QC analysis with a database search, we will need to use a few more parameters. You will also need a fasta sequence database. We will be using a human database from [UniProt](https://www.uniprot.org/). The search engine we will demonstrate using is IdentiPy, but RawTools is also compatible with X! Tandem. Input the command below:
 
-`>RawTools qc -d D:\rawTools\ -q D:\rawTools\qc_output_wSearch\ -i --db D:\rawTools\uniprot_human.fasta --fmods 57.0214@C -xmod 15.9949@M -N 1000`
+`>RawTools qc -d D:\rawTools\ -q D:\rawTools\qc_output_wSearch\ -s identipy --db D:\rawTools\uniprot_human.fasta --fmods 57.0214@C -xmod 15.9949@M -N 1000`
 
 This command may need modification depending on your system. Specifically, the `-p` and `-I` flags are trying to locate the python and identipy bin files. If you encounter issues tracking these files down, please make a post on the [Issues page](https://github.com/kevinkovalchik/RawTools/issues) of this GitHub and we will help you.
 
-In this command, the `-i` flag is telling RawTools to do an IdentiPy search. The `--db` input is giving the path to the fasta database to use in the IdentiPy search. This should just be a normal forward database, with no decoy sequences. The `--fmods` is giving the fixed modification to the IdentiPy search. The `--xmod`, `--nmod`, and `--kmod` are all variable modification inputs. The `--xmod` flag is for individual variable modifications, like oxidation or any others. For isobaric tagging, use the `--nmod` and `--kmod` tags. The Command prompt output should appear similar to below:
+In this command, the `-s identipy` argument is telling RawTools to do an IdentiPy search. X! Tandem can be similarly invoked using `-s xtandem`. The `--db` input is giving the path to the fasta database to use in the IdentiPy search. This should just be a normal forward database, with no decoy sequences. The `--fmods` is giving the fixed modification to the IdentiPy search. The `--xmod`, `--nmod`, and `--kmod` are all variable modification inputs. The `--xmod` flag is for individual variable modifications, like oxidation or any others. For isobaric tagging, use the `--nmod` and `--kmod` tags. The Command prompt output should appear similar to below:
 
 ![](https://github.com/kevinkovalchik/RawTools/blob/master/documentation/help_images/windows-image14.PNG)
 
