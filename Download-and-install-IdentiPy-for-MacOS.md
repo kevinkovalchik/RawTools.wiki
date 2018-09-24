@@ -1,4 +1,4 @@
-If you want to use the 'preview' search functionality of the RawTools quality control feature, you will need to download and install [IdentiPy](https://bitbucket.org/levitsky/identipy/) (PMID: 29682971). 
+If you want to use the 'preview' search functionality of the RawTools quality control feature, you will need to download and install [IdentiPy](https://bitbucket.org/levitsky/identipy/) (PMID: 29682971) or [X! Tandem](https://www.thegpm.org/TANDEM/).
 
 <br>
 
