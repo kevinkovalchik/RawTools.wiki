@@ -8,6 +8,8 @@ Welcome to the RawTools wiki! On this page you will find information related to 
 
 These guides have been separated by operating system to make them easier to follow. Find your operating system and follow through the guides to start using RawTools!
 
+Please note that, unlike MSFileReader, the new RawFileReader from Thermo Fisher does not require a separate installation.
+
 **Minimum/Recommended System Requirements**
 
 RawTools requires a 64-bit operating system.
