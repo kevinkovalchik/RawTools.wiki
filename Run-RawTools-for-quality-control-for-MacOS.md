@@ -30,7 +30,7 @@ Within the `qc_output` folder, a `QC.xml` tracking folder and a `QcDataTable.csv
 
 To perform a QC analysis with a database search, we will need to use a few more parameters. You will also need a fasta sequence database. We will be using a human database from [UniProt](https://www.uniprot.org/). The search engine we will demonstrate using is IdentiPy, but RawTools is also compatible with X! Tandem. Input the command below:
 
-`$mono RawTools.exe qc -d ~/Desktop/RawTools/data/ -q ~/Desktop/RawTools/data/qc_output_wSearch/ -s identipy --db ~/Desktop/RawTools/data/uniprot_human.fasta --fmods 57.0214@C -xmod 15.9949@M -N 1000 -p /Library/Frameworks/Python.framework/Versions/2.7/bin/python2.7 -I /Library/Frameworks/Python.framework/Versions/2.7/bin/identipy`
+`$mono RawTools.exe qc -d ~/Desktop/RawTools/data/ -q ~/Desktop/RawTools/data/qc_output_wSearch/ -s identipy --db ~/Desktop/RawTools/data/uniprot_human.fasta --fmods 57.0214@C --xmod 15.9949@M -N 1000 -p /Library/Frameworks/Python.framework/Versions/2.7/bin/python2.7 -I /Library/Frameworks/Python.framework/Versions/2.7/bin/identipy`
 
 This command may need modification depending on your system. Specifically, the `-p` and `-I` flags are trying to locate the python and identipy bin files. If you encounter issues tracking these files down, please make a post on the [Issues page](https://github.com/kevinkovalchik/RawTools/issues) of this GitHub and we will help you.
 
