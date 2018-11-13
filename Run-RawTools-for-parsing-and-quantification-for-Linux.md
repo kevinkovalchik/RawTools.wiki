@@ -46,7 +46,7 @@ As you may have noticed, there are many other flags available with parse. These 
 
 `$mono RawTools.exe parse -f /home/[username]/RawTools/RawTools-master/ch_23Aug2018_HeLa_Std_1.raw -puxm`
 
-This command will generated `_Metrics.txt` (`-x` flag) and `_Matrix.txt` (`-p` flag) outputs in the same location as the original raw file, as well as creating an MGF output (triggered by the `-m` flag) that can be used in database searching. When creating an MGF, the `-c` and `-y` flags can be used to control the masses and intensities output into the final MGF. The additional `-u` flag adds precursor quantification to the `_Matrix.txt` output file, as described [here](https://github.com/kevinkovalchik/RawTools/wiki/Matrix-data-output).
+This command will generated `_Metrics.txt` (`-x` flag) and `_Matrix.txt` (`-p` flag) outputs in the same location as the original raw file, as well as creating an MGF output (triggered by the `-m` flag) that can be used in database searching. When creating an MGF, the `-c` and `-y` flags can be used to control the masses and intensities output into the final MGF. In addition, the `-R` flag will trigger the recalibration of the precursor ion masses and charge states for the MGF. The additional `-u` flag adds precursor quantification to the `_Matrix.txt` output file, as described [here](https://github.com/kevinkovalchik/RawTools/wiki/Matrix-data-output).
 
 <br>
 
