@@ -18,7 +18,7 @@ There are no real minimum requirements in terms of processor speed, hard drive s
 
 **Windows**
 
-For Windows, we will using using a 64-bit Windows 10 system with a Core i7-6400 @ 3.4GHz processor and 32GB of RAM. RawTools requires .NET 4.6.2 or greater, and thus the operating system requirements are based on the requirements of this package.  
+RawTools requires .NET 4.6.2 or greater, and thus the operating system requirements are based on the requirements of this package.  
 
 1. [Download and install .NET 4.6.2 from Microsoft for Windows](https://github.com/kevinkovalchik/RawTools/wiki/Download-and-install-.NET-4.6.2-from-Microsoft-for-Windows).
 2. [Download and prepare RawTools for Windows](https://github.com/kevinkovalchik/RawTools/wiki/Download-and-prepare-RawTools-for-Windows).
@@ -31,7 +31,7 @@ For Windows, we will using using a 64-bit Windows 10 system with a Core i7-6400 
 
 **Linux**
 
-For Linux, we will be using a CentOS 7 system with an Intel Xeon E5-2690 @ 2.9GHz processor and 132GB of RAM. RawTools requires the use of [Mono](https://www.mono-project.com/) as a .NET package on Linux.    
+For Linux, we will be using a CentOS 7 system. RawTools requires the use of [Mono](https://www.mono-project.com/) as a .NET package on Linux.    
 
 1. [Download and install Mono for Linux](https://github.com/kevinkovalchik/RawTools/wiki/Download-and-install-Mono-for-Linux).
 2. [Download and prepare RawTools for Linux](https://github.com/kevinkovalchik/RawTools/wiki/Download-and-prepare-RawTools-for-Linux).
@@ -44,7 +44,7 @@ For Linux, we will be using a CentOS 7 system with an Intel Xeon E5-2690 @ 2.9GH
 
 **MacOS**
 
-For MacOS, we will be using a MacBook Air system ('High Sierra' 10.13.1) with a 1.6 GHz Core i5 processor and 4GB of RAM. RawTools requires [Mono](https://www.mono-project.com/) as a .NET package on MacOS. 
+For MacOS, we will be using a MacBook Air system ('High Sierra' 10.13.1). RawTools requires [Mono](https://www.mono-project.com/) as a .NET package on MacOS. 
 
 1. [Download and install Mono for MacOS](https://github.com/kevinkovalchik/RawTools/wiki/Download-and-install-Mono-for-MacOS).
 2. [Download and prepare RawTools for MacOS](https://github.com/kevinkovalchik/RawTools/wiki/Download-and-prepare-RawTools-for-MacOS).
