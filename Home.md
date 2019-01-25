@@ -14,7 +14,7 @@ Please note that, unlike MSFileReader, the new RawFileReader from Thermo Fisher 
 
 RawTools requires a 64-bit operating system.
 
-There are no real minimum requirements in terms of processor speed, hard drive space (if you have space for 1GB raw files you have space for RawTools!) or RAM. However, to increase processing speed, significant portions of the raw file are stored in memory, so your RAM needs will scale with the size of raw file with which you are working. Having said that, unless you are using a netbook from 2010, most modern computers should have no trouble running RawTools.
+There are no real minimum requirements in terms of processor speed, hard drive space or RAM. However, to increase processing speed, significant portions of the raw file are extracted into memory, so your RAM needs will scale with the size of raw file with which you are working. For very large raw files (>~2GB) the memory usage can become quite high. If you have enough virtual memory or swap space you should still be able to process these large files, but things will get slower. If you deal with very very large files (>5GB) you run a real risk of running out of virtual memory or swap space, so, if you run into problems, increasing these values might help.
 
 **Windows**
 
