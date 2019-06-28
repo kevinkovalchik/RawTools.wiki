@@ -4,15 +4,15 @@ The output of a metrics file is trigged by the `-x` flag in RawTools.
 
 **Windows**
 
-`>RawTools.exe parse -f [path to raw file to be analyzed] -x`
+`>RawTools.exe -f [path to raw file to be analyzed] -x`
 
 **Linux**
 
-`$mono RawTools.exe parse -f [path to raw file to be analyzed] -x`
+`$mono RawTools.exe -f [path to raw file to be analyzed] -x`
 
 **MacOS**
 
-`$mono RawTools.exe parse -f [path to raw file to be analyzed] -x`
+`$mono RawTools.exe -f [path to raw file to be analyzed] -x`
 
 <br>
 

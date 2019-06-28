@@ -16,7 +16,7 @@ To quickly test whether RawTools is ready to run, open the 'Terminal' applicatio
 
 Use the command `$cd Desktop\RawTools` to navigate to your folder if you made it on the Desktop like we did.
 
-Enter the command `$mono RawTools.exe --help`. The output should be similar to that seen below. 
+Enter the command `$mono RawTools.exe -help`. The output should be similar to that seen below. 
 
 ![](https://github.com/kevinkovalchik/RawTools/blob/master/documentation/help_images/macOS-image3.png)
 

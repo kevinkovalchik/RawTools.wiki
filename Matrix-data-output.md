@@ -4,15 +4,15 @@ The output of a scan matrix file is trigged by the `-p` flag in RawTools.
 
 **Windows**
 
-`>RawTools.exe parse -f [path to raw file to be analyzed] -p`
+`>RawTools.exe -f [path to raw file to be analyzed] -p`
 
 **Linux**
 
-`$mono RawTools.exe parse -f [path to raw file to be analyzed] -p`
+`$mono RawTools.exe -f [path to raw file to be analyzed] -p`
 
 **MacOS**
 
-`$mono RawTools.exe parse -f [path to raw file to be analyzed] -p`
+`$mono RawTools.exe -f [path to raw file to be analyzed] -p`
 
 <br>
 
@@ -56,15 +56,15 @@ The parse command can also be used in combination with the '-u' flag to add prec
 
 **Windows**
 
-`>RawTools.exe parse -f [path to raw file to be analyzed] -pu`
+`>RawTools.exe -f [path to raw file to be analyzed] -pu`
 
 **Linux**
 
-`$mono RawTools.exe parse -f [path to raw file to be analyzed] -pu`
+`$mono RawTools.exe -f [path to raw file to be analyzed] -pu`
 
 **MacOS**
 
-`$mono RawTools.exe parse -f [path to raw file to be analyzed] -pu`
+`$mono RawTools.exe -f [path to raw file to be analyzed] -pu`
 
 <br>
 

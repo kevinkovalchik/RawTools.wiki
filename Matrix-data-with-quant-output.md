@@ -4,15 +4,15 @@ The output of a scan matrix file is trigged by the `-q` flag in RawTools.
 
 **Windows**
 
-`>RawTools.exe parse -f [path to raw file to be analyzed] -q -r TMT10`
+`>RawTools.exe -f [path to raw file to be analyzed] -q -r TMT10`
 
 **Linux**
 
-`$mono RawTools.exe parse -f [path to raw file to be analyzed] -q -r TMT10`
+`$mono RawTools.exe -f [path to raw file to be analyzed] -q -r TMT10`
 
 **MacOS**
 
-`$mono RawTools.exe parse -f [path to raw file to be analyzed] -q -r TMT10`
+`$mono RawTools.exe -f [path to raw file to be analyzed] -q -r TMT10`
 
 <br>
 

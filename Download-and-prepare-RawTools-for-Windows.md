@@ -32,7 +32,7 @@ In the upper right of the window which opens up, click the `New` button, and the
 
 Click `Ok` on all the windows which have opened until you get out of these dialogs.
 
-Test it out by opening a Command prompt or PowerShell window and type `RawTools --help` and hit Enter. If everything is set up correctly, the help screen should appear.
+Test it out by opening a Command prompt or PowerShell window and type `RawTools -help` and hit Enter. If everything is set up correctly, the help screen should appear.
 
 ![](https://github.com/kevinkovalchik/RawTools/blob/master/documentation/help_images/windows-image5.PNG)
 

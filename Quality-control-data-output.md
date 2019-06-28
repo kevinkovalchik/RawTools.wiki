@@ -1,18 +1,14 @@
 ### Making a quality control output file
 
-The output of a quality control file is trigged by the `qc` flag in RawTools. These QC commands invoke the IdentiPy search, which is optional. 
+The output of a quality control file is trigged by the `-qc` argument in RawTools. Note that `-qc` must be used in conjunction with `-d`. These QC commands invoke the X! Tandem search, which is optional.
 
 **Windows**
 
-`>RawTools.exe qc -d [path to directory containing files to qc] -q [path to the qc output directory to be created] -i --db [path to a fasta database file for the database search] --fmods 57.0214@C --xmod 15.9959@M -N 1000`
+`>RawTools.exe -d [path to directory containing files to qc] -qc [path to the qc output directory to be created] -X [path to xtandem directory] -db [path to a fasta database file for the database search] -fmods 57.0214@C -vmods 15.9959@M -N 1000`
 
-**Linux**
+**Linux and MacOS**
 
-`$mono RawTools.exe qc -d [path to directory containing files to qc] -q [path to the qc output directory to be created] -i --db [path to a fasta database file for the database search] --fmods 57.0214@C --xmod 15.9959@M -p [path to the python bin file] -I [path to the identipy script file] -N 1000`
-
-**MacOS**
-
-`$mono RawTools.exe qc -d [path to directory containing files to qc] -q [path to the qc output directory to be created] -i --db [path to a fasta database file for the database search] --fmods 57.0214@C --xmod 15.9959@M -p [path to the python bin file] -I [path to the identipy script file] -N 1000`
+`$mono RawTools.exe qc -d [path to directory containing files to qc] -q [path to the qc output directory to be created] -X [path to xtandem directory] -db [path to a fasta database file for the database search] -fmods 57.0214@C -vmods 15.9959@M -N 1000`
 
 <br>
 

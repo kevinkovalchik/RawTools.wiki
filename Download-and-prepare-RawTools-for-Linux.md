@@ -34,7 +34,7 @@ To quickly test whether RawTools is ready to run, open the Terminal application 
 
 Enter the command:
 
-`$mono RawTools.exe --help`
+`$mono RawTools.exe -help`
 
 The output should be similar to that seen below. 
 
