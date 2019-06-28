@@ -44,15 +44,18 @@ The data can be interpreted as described below.
 | Ms1MedianSummedIntensity | Median of the summed intensities of all MS1 scans across a run. |
 | Ms2MedianSummedIntensity | Median of the summed intensities of all MS2 scans across a run. |
 | MedianPrecursorIntensity | Median of the intensities of all precursors observed in a run. |
+| MedianMS1IsolationInterference| Median of the isolation intereference of all MS2 scans across a run. |
 | MedianMs2PeakFractionConsumingTop80PercentTotalIntensity | Median across all MS2 scans of the proportion of all observed peaks in an MS2 scan that equate to 80% of the observed ion signal in a that MS2 (e.g. how many peaks is the MS2 signal spread across - gives a measure of fragmentation efficiency). |
-| EsiInstabilityFlags(count) | The count of the number of MS1 scans where electrospray instability was observed. An ESI instability event is defined as Instability = Number of MS1 scans whose neighbor differs in signal by >10-fold |
+| NumEsiInstabilityFlags(count) | The count of the number of MS1 scans where electrospray instability was observed. An ESI instability event is defined as Instability = Number of MS1 scans whose neighbor differs in signal by >10-fold |
 | MedianMassDrift(ppm) | The median of the observed mass errors between detected and calculated peptide masses using the hits from the IdentiPy search. |  
 | IdentificationRate(IDs/Ms2Scan) | Number of peptide spectral matches as a proportion of the total number of MS2 scans. |
 | DigestionEfficiency | Efficiency of enzyme digest. Calculated as digestion efficiency = number of peptides with no missed cleavages / total number of identified peptides. |
 | MissedCleavageRate(/PSM) | The mean of the number of missed cleavages observed for each PSM. |
-| ModificationFrequencyAtNTerm | Labeling efficiency for isobaric tags at the peptide N-terminus as specified in the IdentiPy search. |
-| ModificationFrequencyAtK | Labeling efficiency for isobaric tags at lysine as specified in the IdentiPy search. |
-| ModificationFrequencyAtX | The frequency of modification of a labeling reagent or modification specified in the IdentiPy search. |
+| [X]_ModificationFrequency | Frequency of modification X. There will be a column in the table for each variable modification. |
+| MedianPeptideScore | The median hyperscore reported by X! Tandem of all identified peptides across a run. |
+| CutoffDecoyScore | The score used as a cutoff when validating PSMs (0.05 FDR). |
+| NumberOfPSMs | The number of validated PSMs from the QC search. |
+| NumberOfUniquePeptides | The number of unique peptides identified in the QC search. |
 | MedianMsFillTime | Median time in milliseconds used for ion injection across all MS1 scans. |
 | MedianMs2FillTime | Median time in milliseconds used for ion injection across all MS2 scans. |
 | MedianMs3FillTime | Median time in milliseconds used for ion injection across all MS3 scans. |
@@ -66,6 +69,6 @@ The data can be interpreted as described below.
 | FractionOfRunAbove10%MaxIntensity | The fraction of the acquisition where there are peaks eluting. The appearance of peaks is defined by looking for when a threshold of 10% of the total summed intensity of the most intense MS1 scan is exceeded. A moving average with a window of 20 MS1 scans is used to determine when the threshold is surpassed. |
 | IdChargeRatio3to2 | The ratio of +3 charge state precursors to those assigned as +2. |
 | IdChargeRatio4to2 | The ratio of +4 charge state precursors to those assigned as +2. |
-| IdentipyParameters | The parameters used in the IdentiPy search. |
+| SearchParameters | The parameters used in the IdentiPy search. |
 
 

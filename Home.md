@@ -23,8 +23,9 @@ RawTools requires .NET 4.6.2 or greater, and thus the operating system requireme
 1. [Download and install .NET 4.6.2 from Microsoft for Windows](https://github.com/kevinkovalchik/RawTools/wiki/Download-and-install-.NET-4.6.2-from-Microsoft-for-Windows).
 2. [Download and prepare RawTools for Windows](https://github.com/kevinkovalchik/RawTools/wiki/Download-and-prepare-RawTools-for-Windows).
 3. Optional: [download a test dataset for processing with RawTools for Windows](https://github.com/kevinkovalchik/RawTools/wiki/Download-a-test-dataset-for-processing-with-RawTools-for-Windows).
-4. [Run RawTools for parsing and quantification for Windows](https://github.com/kevinkovalchik/RawTools/wiki/Run-RawTools-for-parsing-and-quantification-for-Windows).
-5. [Run RawTools for quality control for Windows](https://github.com/kevinkovalchik/RawTools/wiki/Run-RawTools-for-quality-control-for-Windows).
+4. Optional: [download and prepare X! Tandem](https://github.com/kevinkovalchik/RawTools/wiki/Download-and-prepare-X-Tandem)
+5. [Run RawTools for parsing and quantification for Windows](https://github.com/kevinkovalchik/RawTools/wiki/Run-RawTools-for-parsing-and-quantification-for-Windows).
+6. [Run RawTools for quality control for Windows](https://github.com/kevinkovalchik/RawTools/wiki/Run-RawTools-for-quality-control-for-Windows).
 
 <br>
 
@@ -35,8 +36,9 @@ For Linux, we will be using a CentOS 7 system. RawTools requires the use of [Mon
 1. [Download and install Mono for Linux](https://github.com/kevinkovalchik/RawTools/wiki/Download-and-install-Mono-for-Linux).
 2. [Download and prepare RawTools for Linux](https://github.com/kevinkovalchik/RawTools/wiki/Download-and-prepare-RawTools-for-Linux).
 3. Optional: [download a test dataset for processing with RawTools for Linux](https://github.com/kevinkovalchik/RawTools/wiki/Download-a-test-dataset-for-processing-with-RawTools-for-Linux).
-4. [Run RawTools for parsing and quantification for Linux](https://github.com/kevinkovalchik/RawTools/wiki/Run-RawTools-for-parsing-and-quantification-for-Linux).
-5. [Run RawTools for quality control for Linux](https://github.com/kevinkovalchik/RawTools/wiki/Run-RawTools-for-quality-control-for-Linux). 
+4. Optional: [download and prepare X! Tandem](https://github.com/kevinkovalchik/RawTools/wiki/Download-and-prepare-X-Tandem)
+5. [Run RawTools for parsing and quantification for Linux](https://github.com/kevinkovalchik/RawTools/wiki/Run-RawTools-for-parsing-and-quantification-for-Linux).
+6. [Run RawTools for quality control for Linux](https://github.com/kevinkovalchik/RawTools/wiki/Run-RawTools-for-quality-control-for-Linux). 
 
 <br>
 
@@ -47,8 +49,9 @@ For MacOS, we will be using a MacBook Air system ('High Sierra' 10.13.1). RawToo
 1. [Download and install Mono for MacOS](https://github.com/kevinkovalchik/RawTools/wiki/Download-and-install-Mono-for-MacOS).
 2. [Download and prepare RawTools for MacOS](https://github.com/kevinkovalchik/RawTools/wiki/Download-and-prepare-RawTools-for-MacOS).
 3. Optional: [download a test dataset for processing with RawTools for MacOS](https://github.com/kevinkovalchik/RawTools/wiki/Download-a-test-dataset-for-processing-with-RawTools-for-MacOS).
-4. [Run RawTools for parsing and quantification for MacOS](https://github.com/kevinkovalchik/RawTools/wiki/Run-RawTools-for-parsing-and-quantification-for-MacOS).
-5. [Run RawTools for quality control for MacOS](https://github.com/kevinkovalchik/RawTools/wiki/Run-RawTools-for-quality-control-for-MacOS).
+4. Optional: [download and prepare X! Tandem](https://github.com/kevinkovalchik/RawTools/wiki/Download-and-prepare-X-Tandem)
+5. [Run RawTools for parsing and quantification for MacOS](https://github.com/kevinkovalchik/RawTools/wiki/Run-RawTools-for-parsing-and-quantification-for-MacOS).
+6. [Run RawTools for quality control for MacOS](https://github.com/kevinkovalchik/RawTools/wiki/Run-RawTools-for-quality-control-for-MacOS).
 
 <br>
 
